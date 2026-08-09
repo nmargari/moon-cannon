@@ -1,1 +1,0 @@
-/usr/bin/c++ -O3 -DNDEBUG -Wl,--dependency-file=CMakeFiles/moon_cannon.dir/link.d CMakeFiles/moon_cannon.dir/src/main.cpp.o CMakeFiles/moon_cannon.dir/src/Game.cpp.o CMakeFiles/moon_cannon.dir/src/Physics.cpp.o -o moon_cannon  -Wl,-rpath,/usr/local/lib /usr/local/lib/libraylib.a -L/usr/local/lib -lraylib

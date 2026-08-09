@@ -1,7 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"/home/forgo/projects/moon-cannon/build/cmake_install.cmake"
-	],
-	"Parallel" : false
-}
