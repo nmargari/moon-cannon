@@ -149,3 +149,7 @@ src/
   Game.h/.cpp   -- state machine, input, outcome classification, drawing
   main.cpp      -- window setup and the main loop
 ```
+
+## License
+
+MIT — see [LICENSE](LICENSE).

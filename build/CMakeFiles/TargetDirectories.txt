@@ -1,0 +1,3 @@
+/home/forgo/projects/moon-cannon/build/CMakeFiles/moon_cannon.dir
+/home/forgo/projects/moon-cannon/build/CMakeFiles/edit_cache.dir
+/home/forgo/projects/moon-cannon/build/CMakeFiles/rebuild_cache.dir
